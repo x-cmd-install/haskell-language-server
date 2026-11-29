@@ -32,19 +32,6 @@
   origversion: null
   status: rolling
   summary: Integration point for ghcide and haskell-ide-engine. One IDE to rule them all
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: haskell-language-server
-  binname: haskell-language-server
-  visiblename: haskell-language-server
-  version: 2.11.0.0
-  origversion: 2.11.0.0_1
-  status: outdated
-  summary: Integration of ghcide and haskell-ide-engine
-  maintainers:
-    - waynevanson@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: macports
   srcname: devel/haskell-language-server
   binname: haskell-language-server
@@ -117,9 +104,9 @@
 - repo: nix_unstable
   srcname: haskell-language-server
   visiblename: haskell-language-server
-  version: 2.13.0.0
+  version: 2.15.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: LSP server for GHC
   maintainers:
     - mail@maralorn.de
@@ -168,5 +155,18 @@
   version: 2.15.0.0
   origversion: null
   status: newest
+  licenses:
+    - Apache-2.0
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: haskell-language-server
+  binname: haskell-language-server
+  visiblename: haskell-language-server
+  version: 2.11.0.0
+  origversion: 2.11.0.0_1
+  status: outdated
+  summary: Integration of ghcide and haskell-ide-engine
+  maintainers:
+    - waynevanson@gmail.com
   licenses:
     - Apache-2.0
