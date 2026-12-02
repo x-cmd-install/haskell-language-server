@@ -47,22 +47,22 @@ x install haskell-language-server
 
 ## 流行度
 
-- **Star**: 2,970 · **Fork**: 474 · **开放 issue**: 2,508 · **贡献者**: 329
+- **Star**: 2,969 · **Fork**: 474 · **开放 issue**: 2,508 · **贡献者**: 329
 
 ## 累计统计
 
-- **发布数**: 45 · **已合并 PR**: 2164 · **开放 PR**: 75 · **已关闭 issue**: 2018 · **开放 issue**: 490 · **提交数**: 4066
+- **发布数**: 45 · **已合并 PR**: 2164 · **开放 PR**: 76 · **已关闭 issue**: 2018 · **开放 issue**: 490 · **提交数**: 4066
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 14 | 4 | 9 | 4 | 20 |
-| last60d | 2026-10-02 | 0 | 38 | 14 | 17 | 18 | 42 |
-| 90d | 2026-09-02 | 1 | 51 | 15 | 28 | 32 | 59 |
-| last180d | 2026-06-04 | 1 | 113 | 24 | 47 | 48 | 137 |
-| 360d | 2025-12-06 | 3 | 185 | 33 | 97 | 68 | 229 |
-| last720d | 2024-12-11 | 6 | 311 | 43 | 193 | 113 | 380 |
+| 30d | 2026-11-02 | 0 | 14 | 5 | 8 | 4 | 20 |
+| last60d | 2026-10-03 | 0 | 38 | 15 | 17 | 18 | 42 |
+| 90d | 2026-09-03 | 1 | 50 | 16 | 27 | 32 | 59 |
+| last180d | 2026-06-05 | 1 | 113 | 25 | 47 | 47 | 137 |
+| 360d | 2025-12-07 | 3 | 185 | 34 | 97 | 68 | 229 |
+| last720d | 2024-12-12 | 6 | 311 | 44 | 192 | 113 | 380 |
 
 ## Release 资产
 
@@ -90,6 +90,17 @@ x install haskell-language-server
 | [SHA256SUMS](https://github.com/haskell/haskell-language-server/releases/download/2.15.0.0/SHA256SUMS) | 2.2 KiB | `other` |
 | [SHA256SUMS.sig](https://github.com/haskell/haskell-language-server/releases/download/2.15.0.0/SHA256SUMS.sig) | 597 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/haskell-language-server) 上共有 **16** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.15.0.0` | ✅ latest |
+| Nix unstable | `2.15.0.0` | ✅ latest |
+| Void | `2.11.0.0` | ⚠️ outdated |
+| Alpine edge | `2.14.0.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 haskell-language-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `haskell-language-server` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +110,4 @@ haskell-language-server 的安装元数据由 [x-cmd/install](https://github.com
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:48:38Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:32:29Z._
