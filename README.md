@@ -14,11 +14,11 @@ x install haskell-language-server
 
 ## Code insight
 
-Total: **81,614** lines of code across **1706** files in the top 5 languages.
+Total: **81,627** lines of code across **1707** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 66,576 | 13,883 | 10,367 | 1600 |
+| Haskell | 66,589 | 13,890 | 10,371 | 1601 |
 | Json | 6,347 | 0 | 0 | 14 |
 | Cabal | 3,613 | 310 | 506 | 82 |
 | JavaScript | 1,781 | 52 | 0 | 4 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 2167 · **Open PRs**: 82 · **Closed issues**: 2019 · **Open issues**: 491 · **Commits**: 4069
+- **Releases**: 45 · **Merged PRs**: 2168 · **Open PRs**: 81 · **Closed issues**: 2020 · **Open issues**: 490 · **Commits**: 4070
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 14 | 11 | 3 | 6 | 19 |
-| last60d | 2026-10-09 | 0 | 36 | 18 | 15 | 16 | 34 |
-| 90d | 2026-09-09 | 0 | 49 | 22 | 22 | 25 | 57 |
-| last180d | 2026-06-11 | 1 | 103 | 28 | 46 | 45 | 136 |
-| 360d | 2025-12-13 | 3 | 188 | 40 | 98 | 69 | 232 |
-| last720d | 2024-12-18 | 6 | 314 | 50 | 193 | 113 | 383 |
+| 30d | 2026-11-09 | 0 | 14 | 10 | 3 | 6 | 20 |
+| last60d | 2026-10-10 | 0 | 33 | 15 | 15 | 13 | 35 |
+| 90d | 2026-09-10 | 0 | 50 | 21 | 21 | 25 | 58 |
+| last180d | 2026-06-12 | 1 | 103 | 27 | 46 | 45 | 137 |
+| 360d | 2025-12-14 | 3 | 188 | 39 | 99 | 68 | 233 |
+| last720d | 2024-12-19 | 6 | 315 | 49 | 194 | 112 | 384 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:58:49Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:20:11Z._
