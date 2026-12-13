@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,966 · **Forks**: 475 · **Open issues**: 2,510 · **Contributors**: 329
+- **Stars**: 2,966 · **Forks**: 477 · **Open issues**: 2,510 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 2170 · **Open PRs**: 80 · **Closed issues**: 2020 · **Open issues**: 490 · **Commits**: 4072
+- **Releases**: 45 · **Merged PRs**: 2170 · **Open PRs**: 81 · **Closed issues**: 2020 · **Open issues**: 490 · **Commits**: 4072
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 16 | 9 | 2 | 5 | 22 |
-| last60d | 2026-10-13 | 0 | 30 | 10 | 13 | 8 | 37 |
-| 90d | 2026-09-13 | 0 | 52 | 20 | 20 | 25 | 60 |
-| last180d | 2026-06-15 | 1 | 103 | 25 | 45 | 45 | 139 |
-| 360d | 2025-12-17 | 3 | 190 | 38 | 98 | 68 | 235 |
-| last720d | 2024-12-22 | 6 | 317 | 48 | 193 | 112 | 386 |
+| 30d | 2026-11-13 | 0 | 15 | 10 | 2 | 4 | 17 |
+| last60d | 2026-10-14 | 0 | 29 | 11 | 13 | 8 | 34 |
+| 90d | 2026-09-14 | 0 | 52 | 21 | 20 | 24 | 54 |
+| last180d | 2026-06-16 | 1 | 103 | 26 | 45 | 44 | 131 |
+| 360d | 2025-12-18 | 3 | 190 | 39 | 97 | 68 | 234 |
+| last720d | 2024-12-23 | 6 | 314 | 49 | 193 | 112 | 386 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:13:59Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:20:58Z._
