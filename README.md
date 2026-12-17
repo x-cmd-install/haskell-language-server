@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 2177 · **Open PRs**: 83 · **Closed issues**: 2023 · **Open issues**: 491 · **Commits**: 4079
+- **Releases**: 45 · **Merged PRs**: 2178 · **Open PRs**: 83 · **Closed issues**: 2023 · **Open issues**: 491 · **Commits**: 4080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 19 | 13 | 0 | 8 | 24 |
-| last60d | 2026-10-17 | 0 | 33 | 14 | 13 | 12 | 41 |
-| 90d | 2026-09-17 | 0 | 52 | 24 | 19 | 27 | 61 |
-| last180d | 2026-06-19 | 1 | 106 | 28 | 45 | 48 | 138 |
-| 360d | 2025-12-21 | 3 | 197 | 41 | 97 | 72 | 241 |
-| last720d | 2024-12-26 | 6 | 321 | 51 | 193 | 116 | 390 |
+| 30d | 2026-11-17 | 0 | 19 | 13 | 0 | 8 | 25 |
+| last60d | 2026-10-18 | 0 | 34 | 14 | 13 | 12 | 42 |
+| 90d | 2026-09-18 | 0 | 52 | 24 | 18 | 27 | 62 |
+| last180d | 2026-06-20 | 1 | 105 | 28 | 45 | 48 | 139 |
+| 360d | 2025-12-22 | 3 | 198 | 41 | 97 | 71 | 242 |
+| last720d | 2024-12-27 | 6 | 322 | 51 | 193 | 116 | 391 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:17:39Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:24:32Z._
