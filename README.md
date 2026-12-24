@@ -14,11 +14,11 @@ x install haskell-language-server
 
 ## Code insight
 
-Total: **81,768** lines of code across **1715** files in the top 5 languages.
+Total: **81,782** lines of code across **1717** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 66,725 | 13,908 | 10,407 | 1609 |
+| Haskell | 66,739 | 13,908 | 10,409 | 1611 |
 | Json | 6,347 | 0 | 0 | 14 |
 | Cabal | 3,618 | 310 | 506 | 82 |
 | JavaScript | 1,781 | 52 | 0 | 4 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.15.0.0` (2026-09-03)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 2,968 · **Forks**: 482 · **Open issues**: 2,516 · **Contributors**: 331
+- **Stars**: 2,968 · **Forks**: 482 · **Open issues**: 2,517 · **Contributors**: 331
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 2184 · **Open PRs**: 86 · **Closed issues**: 2026 · **Open issues**: 490 · **Commits**: 4086
+- **Releases**: 45 · **Merged PRs**: 2185 · **Open PRs**: 85 · **Closed issues**: 2026 · **Open issues**: 491 · **Commits**: 4089
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 20 | 17 | 1 | 7 | 23 |
-| last60d | 2026-10-24 | 0 | 35 | 18 | 13 | 10 | 42 |
-| 90d | 2026-09-24 | 0 | 57 | 27 | 20 | 26 | 65 |
-| last180d | 2026-06-26 | 1 | 109 | 31 | 47 | 45 | 142 |
-| 360d | 2025-12-28 | 3 | 204 | 44 | 98 | 70 | 248 |
-| last720d | 2025-01-02 | 6 | 328 | 54 | 193 | 115 | 397 |
+| 30d | 2026-11-24 | 0 | 21 | 16 | 1 | 8 | 26 |
+| last60d | 2026-10-25 | 0 | 35 | 16 | 12 | 11 | 45 |
+| 90d | 2026-09-25 | 0 | 58 | 26 | 20 | 27 | 68 |
+| last180d | 2026-06-27 | 1 | 110 | 30 | 47 | 46 | 145 |
+| 360d | 2025-12-29 | 3 | 205 | 43 | 98 | 71 | 251 |
+| last720d | 2025-01-03 | 6 | 329 | 53 | 193 | 116 | 400 |
 
 ## Release assets
 
@@ -90,17 +90,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/haskell/haskell-language-server/releases/download/2.15.0.0/SHA256SUMS) | 2.2 KiB | `other` |
 | [SHA256SUMS.sig](https://github.com/haskell/haskell-language-server/releases/download/2.15.0.0/SHA256SUMS.sig) | 597 B | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/haskell-language-server). **4** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.15.0.0` | ✅ latest |
-| Nix unstable | `2.15.0.0` | ✅ latest |
-| Void | `2.11.0.0` | ⚠️ outdated |
-| Alpine edge | `2.14.0.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for haskell-language-server lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `haskell-language-server` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:02Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:43:13Z._
