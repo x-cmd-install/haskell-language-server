@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 21 | 18 | 1 | 9 | 26 |
-| last60d | 2026-10-26 | 0 | 35 | 18 | 11 | 12 | 45 |
-| 90d | 2026-09-26 | 0 | 58 | 28 | 20 | 28 | 68 |
-| last180d | 2026-06-28 | 1 | 110 | 32 | 46 | 47 | 145 |
-| 360d | 2025-12-30 | 3 | 205 | 45 | 98 | 72 | 251 |
-| last720d | 2025-01-04 | 6 | 329 | 55 | 193 | 117 | 400 |
+| 30d | 2026-11-26 | 0 | 20 | 18 | 1 | 9 | 26 |
+| last60d | 2026-10-27 | 0 | 35 | 18 | 11 | 12 | 45 |
+| 90d | 2026-09-27 | 0 | 58 | 28 | 20 | 28 | 68 |
+| last180d | 2026-06-29 | 1 | 107 | 32 | 46 | 47 | 145 |
+| 360d | 2025-12-31 | 3 | 205 | 45 | 98 | 72 | 251 |
+| last720d | 2025-01-05 | 6 | 329 | 55 | 193 | 117 | 399 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:44:02Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:26:54Z._
