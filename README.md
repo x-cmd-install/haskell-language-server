@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,972 · **Forks**: 484 · **Open issues**: 2,518 · **Contributors**: 331
+- **Stars**: 2,971 · **Forks**: 484 · **Open issues**: 2,518 · **Contributors**: 331
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 20 | 16 | 1 | 9 | 22 |
-| last60d | 2026-10-31 | 0 | 35 | 18 | 11 | 12 | 43 |
-| 90d | 2026-10-01 | 0 | 58 | 28 | 19 | 27 | 66 |
-| last180d | 2026-07-03 | 1 | 104 | 31 | 46 | 45 | 142 |
-| 360d | 2026-01-04 | 3 | 205 | 45 | 98 | 71 | 252 |
-| last720d | 2025-01-09 | 6 | 327 | 55 | 195 | 115 | 398 |
+| 30d | 2026-12-01 | 0 | 18 | 16 | 1 | 9 | 22 |
+| last60d | 2026-11-01 | 0 | 34 | 18 | 11 | 12 | 43 |
+| 90d | 2026-10-02 | 0 | 58 | 28 | 19 | 26 | 66 |
+| last180d | 2026-07-04 | 1 | 104 | 31 | 44 | 45 | 142 |
+| 360d | 2026-01-05 | 3 | 205 | 45 | 97 | 71 | 252 |
+| last720d | 2025-01-10 | 6 | 327 | 55 | 194 | 115 | 398 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for haskell-language-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:02:12Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:05:09Z._
